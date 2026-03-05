@@ -18,8 +18,7 @@ public class Application03 {
         System.out.println("randomnumber = " + randomnumber);
 
         System.out.println("당신이 뽑은 카드는 " + shape[randomshape] + " " + number[randomnumber] + " 입니다.");
-        
 
-    }
+            }
 
 }
